@@ -1,0 +1,8 @@
+measure,value
+stays,136.0
+median_days,2.11
+mean_days,4.45
+longest_days,35.41
+stays_10_days_or_more,17.0
+share_of_stays_10_days_or_more,0.125
+share_of_icu_days_from_those_stays,0.5173
